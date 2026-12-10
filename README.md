@@ -13,7 +13,6 @@ Replace the remaining placeholders (search for `todo`):
 
 - name and postal address in the Impressum (required for business sites in Germany, § 5 DDG)
 - VAT ID line, or a note on the small-business rule (§ 19 UStG)
-- date of the privacy statement
 
 ## Publishing
 
