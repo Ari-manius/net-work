@@ -1,4 +1,4 @@
-# nettworks website
+# NetWork website
 
 Static site for a vendor-neutral network analysis consultancy. Plain HTML and CSS: no build step, no JavaScript, no cookies, no external fonts or scripts.
 
@@ -18,4 +18,4 @@ Replace every placeholder (search for `CONTACT_EMAIL`, `VORNAME`, `FIRST NAME`, 
 
 ## Publishing
 
-GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root. `404.html` assumes the site lives at `/nettworks/`; adjust its links if the repo name or a custom domain changes this.
+GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root. `404.html` assumes the site lives at `/network/`; adjust its links if the repo name or a custom domain changes this.
