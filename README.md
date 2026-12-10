@@ -9,9 +9,8 @@ Static site for a vendor-neutral network analysis consultancy. Plain HTML and CS
 
 ## Before going public
 
-Replace every placeholder (search for `CONTACT_EMAIL`, `VORNAME`, `FIRST NAME`, `todo`):
+Replace the remaining placeholders (search for `todo`):
 
-- contact email (both home pages and both legal pages)
 - name and postal address in the Impressum (required for business sites in Germany, § 5 DDG)
 - VAT ID line, or a note on the small-business rule (§ 19 UStG)
 - date of the privacy statement
